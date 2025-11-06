@@ -1,0 +1,8 @@
+streamlit
+mysql-connector-python
+PyJWT
+bcrypt
+python-dotenv
+pandas
+numpy
+matplotlib
